@@ -1,0 +1,17 @@
+{
+  "name": "sec-gdpr-ccpa-privacy-by-design",
+  "displayName": "Engineering GDPR and CCPA Data Minimization, Consent, and Deletion (Kỹ thuật bảo vệ dữ liệu GDPR và CCPA: tối thiểu hóa, đồng thuận và xóa)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-gdpr-ccpa-privacy-by-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Engineering GDPR and CCPA Data Minimization, Consent, and Deletion | Kỹ thuật bảo vệ dữ liệu GDPR và CCPA: tối thiểu hóa, đồng thuận và xóa - Chuyển hóa yêu cầu quyền riêng tư GDPR",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-gdpr-ccpa-privacy-by-design (Kỹ thuật bảo vệ dữ liệu GDPR và CCPA: tối thiểu hóa, đồng thuận và xóa) to my current task",
+    "Validate inputs and checklist for sec-gdpr-ccpa-privacy-by-design"
+  ]
+}
